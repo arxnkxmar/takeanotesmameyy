@@ -1,0 +1,116 @@
+/* === Global Styling === */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0a0a0f;
+    color: #fff;
+    padding: 20px;
+}
+
+/* Center Container */
+.container {
+    max-width: 750px;
+    margin: auto;
+    background: rgba(20, 20, 30, 0.6);
+    padding: 25px;
+    border-radius: 20px;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 0, 255, 0.2);
+    box-shadow: 0 0 25px rgba(255, 0, 255, 0.4);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 0 0 20px #ff00ff;
+    font-weight: 600;
+}
+
+/* Inputs */
+.input-section input,
+.input-section textarea {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 12px;
+    background: #12121a;
+    border: 1px solid #444;
+    border-radius: 10px;
+    color: #fff;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* Input Focus Glow */
+.input-section input:focus,
+.input-section textarea:focus {
+    border-color: #ff00ff;
+    box-shadow: 0 0 15px #ff00ff;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #ff00ff, #7700ff);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    transition: 0.3s ease;
+    box-shadow: 0 0 10px #ff00ff;
+}
+
+/* Button Hover */
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff00ff, 0 0 40px #7700ff;
+}
+
+/* Search Bar */
+#search {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background: #12121a;
+    border: 1px solid #333;
+    color: #fff;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#search:focus {
+    border-color: cyan;
+    box-shadow: 0 0 15px cyan;
+}
+
+/* Notes Card */
+.note {
+    background: rgba(255, 0, 255, 0.1);
+    border-left: 4px solid #ff00ff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    backdrop-filter: blur(4px);
+    transition: 0.3s ease;
+    box-shadow: 0 0 10px rgba(255, 0, 255, 0.3);
+}
+
+/* Note Hover Neon Glow */
+.note:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px #ff00ff, 0 0 40px #7700ff;
+}
+
+/* Note Delete Button */
+.note button {
+    margin-top: 10px;
+    background: linear-gradient(45deg, #ff0066, #ff0000);
+    box-shadow: 0 0 10px #ff0066;
+}
+
+.note button:hover {
+    box-shadow: 0 0 20px #ff0066, 0 0 35px red;
+    transform: scale(1.07);
+}
